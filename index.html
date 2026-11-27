@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ErosPlaces: descubre establecimientos, consulta información y encuentra nuevos lugares.">
+  <meta name="theme-color" content="#16070d">
+  <title>ErosPlaces | Descubre lugares</title>
+  <style>
+    :root{color-scheme:dark;--bg:#16070d;--surface:#230d17;--accent:#8c003c;--accent-light:#c84b7d;--text:#f7edf1;--muted:#c7b5bd;--line:rgba(255,255,255,.12);--max:980px}
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 0,#42142b 0,var(--bg) 48rem);color:var(--text);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;display:flex;flex-direction:column}
+    a{color:#f2a6c3;text-underline-offset:4px}a:hover{color:#fff}.wrap{width:min(calc(100% - 32px),var(--max));margin:0 auto}
+    header{padding:28px 0;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:12px}.mark{display:grid;place-items:center;width:48px;height:48px;border-radius:15px;background:var(--accent);font-size:25px;font-weight:800;box-shadow:0 8px 28px rgba(140,0,60,.35)}.brand-name{font-weight:800;letter-spacing:.08em;font-size:1.12rem}
+    main{flex:1;display:grid;place-items:center;padding:64px 0}.hero{max-width:760px;text-align:center}.eyebrow{color:#e18bab;text-transform:uppercase;letter-spacing:.16em;font-size:.78rem;font-weight:750}.hero h1{font-size:clamp(2.5rem,7vw,4.8rem);line-height:1.05;letter-spacing:-.045em;margin:14px 0 20px}.hero p{font-size:clamp(1rem,2vw,1.2rem);color:var(--muted);margin:0 auto;max-width:650px}
+    .links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:42px auto 0;max-width:680px;text-align:left}
+    .card{display:block;text-decoration:none;color:var(--text);background:rgba(35,13,23,.85);border:1px solid var(--line);border-radius:18px;padding:22px;transition:transform .18s ease,border-color .18s ease}
+    .card:hover{transform:translateY(-3px);border-color:var(--accent-light);color:var(--text)}
+    .icon{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:rgba(140,0,60,.35);font-size:21px;margin-bottom:15px}
+    .card strong{display:block;font-size:1.08rem;margin-bottom:5px}.card span:last-child{display:block;color:var(--muted);font-size:.92rem}
+    .contact{margin-top:30px;color:var(--muted);font-size:.95rem}footer{border-top:1px solid var(--line);padding:22px 0 30px;color:var(--muted);font-size:.88rem;text-align:center}
+    @media(max-width:600px){main{padding:48px 0}.links{grid-template-columns:1fr}.card{padding:19px}}
+  </style>
+</head>
+<body>
+  <header><div class="wrap"><div class="brand"><div class="mark" aria-hidden="true">E</div><div class="brand-name">EROSPLACES</div></div></div></header>
+  <main><div class="wrap"><div class="hero">
+    <div class="eyebrow">Explora · Descubre · Comparte</div>
+    <h1>Descubre lugares,<br>vive experiencias.</h1>
+    <p>Encuentra establecimientos, consulta información útil y descubre nuevos lugares con ErosPlaces.</p>
+    <div class="links">
+      <a class="card" href="/politica/">
+        <span class="icon" aria-hidden="true">🛡</span>
+        <strong>Política de privacidad</strong>
+        <span>Conoce cómo tratamos y protegemos tu información personal.</span>
+      </a>
+      <a class="card" href="/terminosycondiciones/">
+        <span class="icon" aria-hidden="true">📄</span>
+        <strong>Términos y condiciones</strong>
+        <span>Consulta las condiciones para utilizar ErosPlaces.</span>
+      </a>
+    </div>
+    <div class="contact">Contacto: <a href="mailto:support@erosplaces.com">support@erosplaces.com</a></div>
+  </div></div></main>
+  <footer><div class="wrap">© 2026 ErosPlaces. Todos los derechos reservados.</div></footer>
+</body>
+</html>
