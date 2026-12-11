@@ -17,7 +17,7 @@
     .card:hover{transform:translateY(-3px);border-color:var(--accent-light);color:var(--text)}
     .icon{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:rgba(140,0,60,.35);font-size:21px;margin-bottom:15px}
     .card strong{display:block;font-size:1.08rem;margin-bottom:5px}.card span:last-child{display:block;color:var(--muted);font-size:.92rem}
-    .contact{margin-top:30px;color:var(--muted);font-size:.95rem}footer{border-top:1px solid var(--line);padding:22px 0 30px;color:var(--muted);font-size:.88rem;text-align:center}
+    .download-button{display:inline-flex;align-items:center;justify-content:center;gap:10px;margin:28px auto 0;padding:14px 24px;border-radius:12px;background:var(--accent);border:1px solid rgba(255,255,255,.16);color:#fff;text-decoration:none;font-weight:800;box-shadow:0 10px 28px rgba(140,0,60,.28);transition:transform .18s ease,background .18s ease}.download-button:hover{background:#a50049;color:#fff;transform:translateY(-2px)}.contact{margin-top:30px;color:var(--muted);font-size:.95rem}footer{border-top:1px solid var(--line);padding:22px 0 30px;color:var(--muted);font-size:.88rem;text-align:center}
     @media(max-width:600px){main{padding:48px 0}.links{grid-template-columns:1fr}.card{padding:19px}}
   </style>
 </head>
@@ -27,6 +27,9 @@
     <div class="eyebrow">Explora · Descubre · Comparte</div>
     <h1>Descubre lugares,<br>vive experiencias.</h1>
     <p>Encuentra establecimientos, consulta información útil y descubre nuevos lugares con ErosPlaces.</p>
+    <a class="download-button" href="https://wylifwgeqewocmmlgwvx.supabase.co/storage/v1/object/public/erosplaces-updates/erosplaces.apk" download>
+      <span aria-hidden="true">⬇</span> Descargar ErosPlaces para Android
+    </a>
     <div class="links">
       <a class="card" href="/politica/">
         <span class="icon" aria-hidden="true">🛡</span>
@@ -37,6 +40,11 @@
         <span class="icon" aria-hidden="true">📄</span>
         <strong>Términos y condiciones</strong>
         <span>Consulta las condiciones para utilizar ErosPlaces.</span>
+      </a>
+      <a class="card" href="/eliminar-cuenta/">
+        <span class="icon" aria-hidden="true">🗑</span>
+        <strong>Eliminar cuenta</strong>
+        <span>Solicita la eliminación de tu cuenta y de los datos asociados.</span>
       </a>
     </div>
     <div class="contact">Contacto: <a href="mailto:support@erosplaces.com">support@erosplaces.com</a></div>
