@@ -5,13 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Descubre establecimientos y encuentra nuevos lugares.">
   <meta name="theme-color" content="#16070d">
+  <link rel="icon" type="image/png" href="assets/Icono_F.png">
   <title>ErosPlaces | Lugares Eróticos</title>
   <style>
     :root{color-scheme:dark;--bg:#16070d;--surface:#230d17;--accent:#8c003c;--accent-light:#c84b7d;--text:#f7edf1;--muted:#c7b5bd;--line:rgba(255,255,255,.12);--max:980px}
     *{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 0,#42142b 0,var(--bg) 48rem);color:var(--text);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;display:flex;flex-direction:column}
     a{color:#f2a6c3;text-underline-offset:4px}a:hover{color:#fff}.wrap{width:min(calc(100% - 32px),var(--max));margin:0 auto}
     header{padding:28px 0;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:12px}
-    .brand-pin{width:34px;height:43px;object-fit:contain;filter:drop-shadow(0 4px 12px rgba(255,0,100,.28))}.brand-logo{width:62px;height:62px;object-fit:contain;filter:drop-shadow(0 4px 14px rgba(255,0,100,.22))}
+    .brand-pin{width:34px;height:43px;object-fit:contain;filter:drop-shadow(0 4px 12px rgba(255,0,100,.28))}
+    .brand-logo{width:62px;height:62px;object-fit:contain;filter:drop-shadow(0 4px 14px rgba(255,0,100,.22))}
+    .hero-title{display:block;width:min(100%,620px);height:auto;object-fit:contain;margin:18px auto 20px;filter:drop-shadow(0 8px 24px rgba(255,190,80,.12))}
     .mark{display:grid;place-items:center;width:48px;height:48px;border-radius:15px;background:var(--accent);font-size:25px;font-weight:800;box-shadow:0 8px 28px rgba(140,0,60,.35)}.brand-name{font-weight:800;letter-spacing:.08em;font-size:1.12rem}
     main{flex:1;display:grid;place-items:center;padding:64px 0}.hero{max-width:760px;text-align:center}.eyebrow{color:#e18bab;text-transform:uppercase;letter-spacing:.16em;font-size:.78rem;font-weight:750}.hero h1{font-size:clamp(2.5rem,7vw,4.8rem);line-height:1.05;letter-spacing:-.045em;margin:14px 0 20px}.hero p{font-size:clamp(1rem,2vw,1.2rem);color:var(--muted);margin:0 auto;max-width:650px}
     .links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:42px auto 0;max-width:680px;text-align:left}
@@ -26,10 +29,11 @@
 <body>
   <header><div class="wrap"><div class="brand"><div class="mark" aria-hidden="true">E</div><div class="brand-name">EROSPLACES</div>
     <img class="brand-pin" src="assets/Icono_F.png" alt="" aria-hidden="true">
-    <img class="brand-logo" src="assets/Logo_F.png" alt="Logotipo de ErosPlaces">
   </div></div></header>
   <main><div class="wrap"><div class="hero">
+    <img class="brand-logo" src="assets/Logo_F.png" alt="Logotipo de ErosPlaces">
     <div class="eyebrow">Explora · Descubre · Comparte</div>
+    <img class="hero-title" src="assets/Titulo_F.png" alt="ErosPlaces Community">
     <h1>Descubre lugares,<br>vive experiencias.</h1>
     <p>Encuentra establecimientos, consulta información útil y descubre nuevos lugares con ErosPlaces.</p>
     <a class="download-button" href="https://wylifwgeqewocmmlgwvx.supabase.co/storage/v1/object/public/erosplaces-updates/erosplaces.apk" download>
